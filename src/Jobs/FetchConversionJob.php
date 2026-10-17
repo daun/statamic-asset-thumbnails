@@ -2,7 +2,6 @@
 
 namespace Daun\StatamicAssetThumbnails\Jobs;
 
-use Daun\StatamicAssetThumbnails\Drivers\ConversionResult;
 use Daun\StatamicAssetThumbnails\Drivers\ConversionStatus;
 use Daun\StatamicAssetThumbnails\Drivers\DriverInterface;
 use Daun\StatamicAssetThumbnails\Services\ThumbnailService;
@@ -53,10 +52,8 @@ class FetchConversionJob implements ShouldQueue
             return;
         }
 
-        if ($result instanceof ConversionResult) {
-            if ($contents = $service->download($result->url)) {
-                $service->put($this->asset, $contents, $result->filename);
-            }
+        if ($contents = $service->download($result->url)) {
+            $service->put($this->asset, $contents, $result->filename);
         }
     }
 
