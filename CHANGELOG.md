@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.2.2] - 2026-12-28
+
+- Test with PHP 8.6
+- Test with latest Transloadit SDK
+
 ## [1.2.1] - 2026-06-02
 
 - Add timeout and max filesize for thumbnail downloads
@@ -40,6 +45,7 @@
 
 - Initial release
 
+[1.2.2]: https://github.com/daun/statamic-asset-thumbnails/releases/tag/1.2.2
 [1.2.1]: https://github.com/daun/statamic-asset-thumbnails/releases/tag/1.2.1
 [1.2.0]: https://github.com/daun/statamic-asset-thumbnails/releases/tag/1.2.0
 [1.1.0]: https://github.com/daun/statamic-asset-thumbnails/releases/tag/1.1.0
