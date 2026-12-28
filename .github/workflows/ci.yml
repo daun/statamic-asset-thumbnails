@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: true
       matrix:
-        php: [8.5, 8.4, 8.3, 8.2]
+        php: [8.6, 8.5, 8.4, 8.3, 8.2]
         laravel: [12.*, 13.*]
         statamic: [6.*]
         include:
@@ -22,9 +22,14 @@ jobs:
           - laravel: 13.*
             testbench: 11.*
             pest: 4.*
+          - laravel: 13.*
+            php: 8.6
+            pest: 5.*
         exclude:
           - laravel: 13.*
             php: 8.2
+          - laravel: 12.*
+            php: 8.6
     name: PHP ${{ matrix.php }} / Laravel ${{ matrix.laravel }} / Statamic ${{ matrix.statamic }}
     steps:
       - name: Checkout code
